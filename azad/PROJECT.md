@@ -4,6 +4,7 @@
 - Name: Pratibha Azad  
 - Phone: +91 8750793779  
 - Email: pratibha.azad18@gmail.com  
+- Location: Delhi, India
 - LinkedIn: https://www.linkedin.com/in/pratibha-azad-2024783bb/  
 - Mailto Link: mailto:pratibha.azad18@gmail.com  
 

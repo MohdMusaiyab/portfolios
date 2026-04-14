@@ -23,7 +23,7 @@ export default function ContactFooter() {
     {
       icon: <MapPin className="w-5 h-5 text-slate-400" />,
       label: "Location",
-      value: "Jaipur, India",
+      value: "Delhi, India",
       href: null
     }
   ];
@@ -137,7 +137,7 @@ export default function ContactFooter() {
           <div className="flex items-center gap-2 text-slate-400 font-medium bg-slate-50 px-4 py-2 rounded-lg">
             <span>Made with</span>
             <Heart className="w-4 h-4 text-rose-500 fill-rose-500" />
-            <span>in Jaipur, India</span>
+            <span>in Delhi, India</span>
           </div>
         </motion.div>
       </div>
