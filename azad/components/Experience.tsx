@@ -21,18 +21,16 @@ const experiences = [
     location: "Jaipur, India",
     duration: "April 2025 – Feb 2026",
     description:
-      "Led end-to-end recruitment for operations, significantly reducing hiring time through structured pipelines and maintaining 100% audit readiness for 150+ employee records.",
+      "Led end-to-end recruitment for operations, significantly reducing hiring time through structured pipelines",
     achievements: [
       "Led end-to-end recruitment: Sourcing, Screening, Onboarding",
       "Reduced average hiring time through structured pipelines",
-      "Managed records for 150+ employees with zero errors",
+      "Managed records for 40+ employees with zero errors",
       "Defined Role requirements and Job Descriptions (JDs)",
       "Drafted and implemented HR policies and SOPs",
     ],
     icon: Users,
     color: "rose",
-    metric: "100% Audit Readiness",
-    metricValue: "150+ Employees",
   },
   {
     company: "KADE VENTURES (Former – Zapminati)",
@@ -51,8 +49,6 @@ const experiences = [
     ],
     icon: TrendingUp,
     color: "blue",
-    metric: "35% Traffic Increase",
-    metricValue: "28% ROI Growth",
   },
 ];
 
@@ -210,32 +206,6 @@ export default function Experience() {
                         <p className="text-slate-600 leading-relaxed mb-6 text-sm sm:text-base">
                           {exp.description}
                         </p>
-
-                        {/* Metrics Highlight */}
-                        <div
-                          className={`grid grid-cols-2 gap-3 mb-6 p-4 rounded-xl ${colors.metricBg}`}
-                        >
-                          <div className="text-center">
-                            <p
-                              className={`text-lg sm:text-xl font-bold ${colors.metricText}`}
-                            >
-                              {exp.metric}
-                            </p>
-                            <p className="text-xs text-slate-500 mt-1">
-                              Key Achievement
-                            </p>
-                          </div>
-                          <div className="text-center border-l border-slate-200">
-                            <p
-                              className={`text-lg sm:text-xl font-bold ${colors.metricText}`}
-                            >
-                              {exp.metricValue}
-                            </p>
-                            <p className="text-xs text-slate-500 mt-1">
-                              Impact
-                            </p>
-                          </div>
-                        </div>
 
                         {/* Achievements List */}
                         <div className="space-y-3">
