@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F9F9F8;
+  --color-foreground: #1A1A1A;
+  --color-muted: #737373;
+  --color-subtle: #E5E5E3;
+  --color-accent: #B23A25;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+}
+
+/* We manually set the root variables for any non-Tailwind usages or legacy support, 
+   though Tailwind v4 handles the above `@theme` for utility classes */
+:root {
+  --background: #F9F9F8;
+  --foreground: #1A1A1A;
+}
+
+/* Let's opt out of dark mode for now to keep the "ink on paper" absolute consistency, 
+   or we can invert everything if we strictly need dark mode. We'll keep it light-only for the print aesthetic as requested by the constraints. */
+@media (prefers-color-scheme: dark) {
+  /* Commented out to enforce the bone white look, but can be inverted easily */
+  /*
+  :root {
+    --background: #1A1A1A;
+    --foreground: #F9F9F8;
+  }
+  */
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  /* Smoother scrolling */
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #E5E5E3;
+  color: #1A1A1A;
+}
