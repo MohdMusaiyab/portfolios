@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer className="py-24">
-      <div className="flex flex-col md:flex-row justify-between items-end gap-12">
+      <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-12">
         
         <div>
           <h2 className="font-serif text-5xl md:text-6xl lg:text-7xl text-foreground mb-8">

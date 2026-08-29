@@ -55,14 +55,14 @@ export default function Projects() {
                 </span>
               </div>
               <div className="md:col-span-1 flex flex-col justify-center md:text-right">
-                <div className="relative flex justify-end items-center w-full min-h-[30px]">
+                <div className="relative flex justify-start md:justify-end items-center w-full min-h-[30px]">
                   {/* Year text slides up and disappears on hover */}
-                  <span className="absolute right-0 text-sm font-sans uppercase tracking-wider text-muted transition-all duration-500 group-hover:-translate-y-4 group-hover:opacity-0">
+                  <span className="absolute left-0 md:left-auto md:right-0 text-sm font-sans uppercase tracking-wider text-muted transition-all duration-500 group-hover:-translate-y-4 group-hover:opacity-0">
                     {item.year}
                   </span>
                   
                   {/* Arrow slides up from bottom on hover */}
-                  <div className="absolute right-0 flex items-center gap-2 text-sm font-sans uppercase tracking-wider text-accent opacity-0 translate-y-4 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 whitespace-nowrap">
+                  <div className="absolute left-0 md:left-auto md:right-0 flex items-center gap-2 text-sm font-sans uppercase tracking-wider text-accent opacity-0 translate-y-4 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 whitespace-nowrap">
                     <span>View</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M7 17l9.2-9.2M17 17V7H7"/>

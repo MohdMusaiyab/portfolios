@@ -63,21 +63,21 @@ export default function Experience() {
 
             <div className="group">
               <h4 className="font-serif text-2xl md:text-3xl text-foreground mb-2 group-hover:text-accent transition-colors duration-300">
-                Codess.Cafe
-              </h4>
-              <p className="text-sm font-sans uppercase tracking-wider text-muted mb-4">Mentee • 2023</p>
-              <p className="text-base md:text-lg font-sans text-muted leading-relaxed">
-                Selected among the Top 1% of 7,000+ applicants nationally for high-intensity technical training and mentorship.
-              </p>
-            </div>
-
-            <div className="group">
-              <h4 className="font-serif text-2xl md:text-3xl text-foreground mb-2 group-hover:text-accent transition-colors duration-300">
                 Kho-Kho Club, NIET
               </h4>
               <p className="text-sm font-sans uppercase tracking-wider text-muted mb-4">Vice President • 2024–2025</p>
               <p className="text-base md:text-lg font-sans text-muted leading-relaxed">
                 Organized team training and match strategy, achieving multiple podium finishes across inter-college tournaments.
+              </p>
+            </div>
+
+            <div className="group">
+              <h4 className="font-serif text-2xl md:text-3xl text-foreground mb-2 group-hover:text-accent transition-colors duration-300">
+                Codess.Cafe
+              </h4>
+              <p className="text-sm font-sans uppercase tracking-wider text-muted mb-4">Mentee • 2023</p>
+              <p className="text-base md:text-lg font-sans text-muted leading-relaxed">
+                Selected among the Top 1% of 7,000+ applicants nationally for high-intensity technical training and mentorship.
               </p>
             </div>
           </div>
