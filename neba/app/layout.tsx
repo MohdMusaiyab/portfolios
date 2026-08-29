@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Instrument_Serif } from "next/font/google";
 import "./globals.css";
+import CursorMascot from "@/components/CursorMascot";
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
@@ -70,6 +71,7 @@ export default function RootLayout({
       className={`${dmSans.variable} ${instrumentSerif.variable} antialiased selection:bg-neutral-200 selection:text-neutral-900`}
     >
       <body className="min-h-screen bg-background text-foreground font-sans flex flex-col items-center overflow-x-hidden">
+        <CursorMascot />
         {/* We center the main content container and give it a max-width for the editorial layout */}
         <div className="w-full max-w-5xl px-6 md:px-12 mx-auto">
           {children}
