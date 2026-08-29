@@ -21,6 +21,9 @@ export const metadata: Metadata = {
   keywords: ["Neba Fatima", "Software Developer", "Backend Developer", "Python", "Java", "Spring Boot", "React", "Portfolio"],
   authors: [{ name: "Neba Fatima" }],
   creator: "Neba Fatima",
+  verification: {
+    google: "tZEIXbvD5UYrx3nodRLPoBvTizs8JtiI0uhBxmyLM4M",
+  },
   openGraph: {
     title: "Neba Fatima — Software Developer",
     description: "Portfolio of Neba Fatima, Computer Science & Engineering student and Software Developer specializing in robust backend architectures.",
