@@ -3,7 +3,7 @@ export default function Hero() {
     <header className="pt-32 pb-16 md:pt-48 md:pb-24 border-b border-subtle">
       {/* Eyebrow or Meta Info */}
       <div className="flex flex-col md:flex-row md:items-baseline justify-between mb-12 md:mb-20 gap-4">
-        <h2 className="text-sm font-sans uppercase tracking-[0.2em] text-muted font-medium">
+        <h2 className="text-sm font-sans uppercase tracking-[0.2em] text-foreground font-bold">
           Neba Fatima
         </h2>
         <p className="text-sm font-sans uppercase tracking-[0.2em] text-muted font-medium">
@@ -59,6 +59,19 @@ export default function Hero() {
               <span>LinkedIn</span>
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
                 <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+
+            {/* Resume Link */}
+            <a
+              href="https://drive.google.com/file/d/1dchE3mQzPLGa4SpEEiACs3DrA2s75Tds/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-2 text-sm md:text-base font-sans font-medium uppercase tracking-widest text-muted transition-colors hover:text-foreground"
+            >
+              <span>Resume</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
               </svg>
             </a>
           </div>
